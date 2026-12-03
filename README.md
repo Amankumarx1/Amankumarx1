@@ -40,53 +40,7 @@
 
 ---
 
-## ⚡ TECHNICAL ARSENAL
 
-<div align="center">
-
-### 🔒 Offensive & Defensive Cybersecurity
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite_Pro-FF6633?style=flat-square&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap_Scripting_Engine-00599C?style=flat-square)
-![Metasploit](https://img.shields.io/badge/Metasploit_Framework-000000?style=flat-square&logoColor=white)
-![DAST & WAF](https://img.shields.io/badge/DAST_%26_ASGI_WAF-00B4D8?style=flat-square)
-![Active Deception](https://img.shields.io/badge/Honeynet_Deception-7209B7?style=flat-square)
-![VAPT](https://img.shields.io/badge/VAPT_%26_OWASP_Top_10-E63946?style=flat-square)
-![OSINT](https://img.shields.io/badge/OSINT_Intelligence-1D3557?style=flat-square)
-![Network Protocols](https://img.shields.io/badge/TCP/IP_•_DNS_•_BGP_•_TLS-2A9D8F?style=flat-square)
-
-### 💻 Languages & System Internals
-![Python](https://img.shields.io/badge/Python_3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C_Systems_Programming-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash_Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL_•_Relational_Schema-CC292B?style=flat-square&logoColor=white)
-
-### ⚙️ Frameworks, Backend & Security Middlewares
-![FastAPI](https://img.shields.io/badge/FastAPI_Async_Engine-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask_Core-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js_Runtime-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express_APIs-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React_SPA-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-### ☁️ Infrastructure, Virtualization, DevOps & Storage
-![Docker](https://img.shields.io/badge/Docker_Containers-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Administration-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VMware](https://img.shields.io/badge/VMware_ESXi/Workstation-607078?style=flat-square&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Git](https://img.shields.io/badge/Git_VCS-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI/CD_Pipelines-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL_Server-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis_In--Memory_Cache-DC382D?style=flat-square&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-</div>
-
----
 
 ## 🛠️ CORE ENGINEERING & SECURITY SYSTEMS
 
@@ -106,8 +60,6 @@ Incoming Request ──▶ [ Edge Profiler & Heuristic Filter ]
    [ Production APIs ]             [ Sandboxed Honeynet Node ]
    [ Core Data Stores ]            [ Telemetry & TTP Logging Engine ]
 ```
-
----
 
 ### 2. `AegisAppSec` — Autonomous DAST & Real-Time ASGI WAF Defense Platform
 > **Architecture**: Application Security Testing (AST) & Real-Time Middleware Shield  
