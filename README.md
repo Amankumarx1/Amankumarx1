@@ -4,7 +4,7 @@
 
 Building security-first platforms, developer tools, and interactive web experiences.
 
-[Resume (PDF)](./Aman_Kumar_Resume.pdf) · [Resume (MD)](./RESUME.md) · [Portfolio](http://amankumarx1.xyz/) · [LinkedIn](https://linkedin.com/in/amankumarx1) · [Email](mailto:Amankumx01@gmail.com)
+[Resume (MD)](./RESUME.md) · [Portfolio](http://amankumarx1.xyz/) · [LinkedIn](https://linkedin.com/in/amankumarx1) · [Email](mailto:Amankumx01@gmail.com)
 
 ---
 
